@@ -9,9 +9,11 @@ Personal Claude Code skills, portable across machines.
 | `architect` | Lock down interfaces, data types, module boundaries, and contracts before writing cross-function code. |
 | `arena` | Explore multiple approaches in parallel and synthesize the strongest parts into one solution. |
 | `benchmark-checklist` | Audit a benchmark claim or number before trusting or reporting it. |
+| `codebase-design` | Shared vocabulary and principles for designing deep modules, seams, and testable interfaces. |
 | `brain-storm` | For a new requirement, map the affected platforms, how they integrate, and acceptance criteria for each. |
 | `blast-radius` | Identify what a seemingly small change can break and prove impact by running real code, tests, or checks. |
 | `feature-map` | Map user-facing features, entry points, routes/UI selectors, key flows, and related files/tests. |
+| `improve-codebase-architecture` | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through the one you pick. |
 | `how` | Explain how a part of the system works by tracing actual code execution paths. |
 | `interrogate` | Stress-test a diff or change adversarially, keeping only proven issues. |
 | `swarm` | Split work into independent sub-tasks across parallel agents and merge into one report. |
@@ -19,7 +21,7 @@ Personal Claude Code skills, portable across machines.
 | `unslop` | Remove unnecessary complexity, fluff, vague claims, and unverified statements. |
 | `why` | Explain why code is written a certain way from git history and PR/commit context. |
 
-`feature-map` and `brain-storm` are original; the rest are condensed adaptations of skills from [pstack](https://github.com/poteto) by poteto.
+`feature-map` and `brain-storm` are original; `codebase-design` and `improve-codebase-architecture` are copied from [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering); the rest are condensed adaptations of skills from [pstack](https://github.com/poteto) by poteto.
 
 ## Install / update (choose which skills)
 
